@@ -426,7 +426,8 @@ async def show_command_help(update: Update, context: ContextTypes.DEFAULT_TYPE) 
         text = """Il comando /gym ti permette di testare la tua squadra contro le varie palestre del gioco\. Puoi selezionare una palestra e fronteggiarla con la tua squadra\. La colonna più a destra indica il numero di livelli necessari per avere almeno tutte le caselle di colore rosso\.\n\nAltrimenti, la funzione "Testa un Pokémon" ti permette di controllare la prestazione di un Pokémon contro varie palestre senza doverlo aggiungere al Team\. Geniale, no\?""" \
         """\nCon "Testa un Pokémon", la risposta che otterrai è di questo tipo:\n\n Per ogni palestra:\n \- Typing: \~: Avg\.bonus \>: Min\.bonus \<: Max\.bonus \(Min\. Lvl\)\n⬜: Losses, 🟥: nWins, 🟨: nWins, 🟩: nWins"""
     elif query.data == HELP_TEAM:
-        text = "Il comando /team ti permette di creare e modificare a tuo piacimento la tua squadra, così da poterla testare contro palestre, selvatici, allenatori e altri giocatori\."
+        text = "Il comando /team ti permette di creare e modificare a tuo piacimento la tua squadra, così da poterla testare contro palestre, selvatici, allenatori e altri giocatori\."\
+        "Ti ricordo che puoi anche mandarmi direttamente la foto della tua card, e io leggerò i Pokémon che ci sono sopra\."
     elif query.data == HELP_DEX:
         r = random_pokemon(troll=False)
         text = f'La sintassi del comando /dex è, per esempio, "/dex {r}\n\nIl primo messaggio ti dà informazioni sul Pokémon\. Il secondo (se arriva), ti dice la \% di matchup favorevoli contro i top100 pokemon non leggendari per bst esistenti\."'
