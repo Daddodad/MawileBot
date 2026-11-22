@@ -1450,10 +1450,10 @@ async def lega_power_main(update: Update, context: ContextTypes.DEFAULT_TYPE) ->
 
     # --- Tabelle potenza per livello (get_power chiamata una volta sola per livello) ---
     ranges = [range(parsed[f'Min{i}'], parsed[f'Max{i}'] + 1) for i in pokemon_non_noti]
-    power_tables = [
-        {lvl: await get_power(parsed[f'Poké{i}'], lvl) for lvl in r}
-        for i, r in zip(pokemon_non_noti, ranges)
-    ]
+    power_tables = []
+    for i, r in zip(pokemon_non_noti, ranges):
+        poke = parsed[f'Poké{i}']
+        power_tables.append({lvl: await get_power(poke, lvl) for lvl in r})
 
     # --- Tutte le combo di livelli che danno la potenza totale giusta ---
     target = parsed['Potenza Totale'] - starting_power
