@@ -437,7 +437,7 @@ async def get_poke_bst(pokemon):
         return 535 + bst_bonus
     if pokemon.lower() in ["keldeo-resolute", "keldeo-ordinary"]:
         return 580 + bst_bonus
-    if pokemon.lower() == "silvally":
+    if pokemon.lower() in ["silvally", "slaking"]:
         return 550 + bst_bonus
 
     if bst >= 670:
