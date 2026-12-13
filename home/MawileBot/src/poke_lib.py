@@ -52,8 +52,8 @@ from datetime import datetime, date
 # coeff = [3, 3.5, 4, 4.5, 5, 5.5]
 # NUM_CASELLE_PER_RIGA = 7
 
-LvL = [ 5,  6,  7,  8,  10, 11,
-        11, 13, 15, 16, 18, 20,
+LvL = [ 5,  6,  7,  8,  10, 12,
+        12, 13, 15, 17, 18, 20,
         20, 22 ,23, 24, 26, 28,
         28, 31, 34, 36, 39, 41,
         41, 44, 46, 49, 52, 54,
@@ -106,8 +106,10 @@ NUM_CASELLE_PER_RIGA = 6
 ##############################################################################################
 ##############################################################################################
 
+
 EVENTUALE_PAUSA = 0  # TOGLILA OGNI NUOVA LEGAAAAAAAAAAAA! Giorni di pausa in una lega (mettili quando inizia la pausa)
 STARTING_DATE = date(2026,12,2)  # Data di inizio della lega, da cambiare ogni lega (metti il giorno prima, la prima casella dura solo 1)
+
 
 ##############################################################################################
 ##############################################################################################
@@ -435,7 +437,7 @@ async def get_poke_bst(pokemon):
         return 535 + bst_bonus
     if pokemon.lower() in ["keldeo-resolute", "keldeo-ordinary"]:
         return 580 + bst_bonus
-    if pokemon.lower() == "silvally":
+    if pokemon.lower() in ["silvally", "slaking"]:
         return 550 + bst_bonus
 
     if bst >= 670:
@@ -846,10 +848,12 @@ def poke_cell_gym(casella):
         return None
 
 async def poke_cell(cell):
-    casella = get_casella()
+    casella = get_casella() + cell
+    if casella >= len(LvL):
+        return None
     multiplier = 5 + 3 * int((casella) / NUM_CASELLE_PER_RIGA)
 
-    if casella < 42:
+    if casella < len(LvL):
         aumento = int(casella/(NUM_CASELLE_PER_RIGA*2)) + 2
         low_power = int((LvL[casella]-aumento)*coeff[int((casella)/NUM_CASELLE_PER_RIGA)])
         mid_power = int((LvL[casella])*coeff[int((casella)/NUM_CASELLE_PER_RIGA)])
@@ -1016,7 +1020,9 @@ def poke_level_range(chat_id, pokemon, max_level=100):
     return lvl_min, lvl_max
 
 async def poke_cell_specific(route,cell,encounters):
-    casella = get_casella()
+    casella = get_casella() + cell
+    if casella >= len(LvL):
+        return None
 
     multiplier = 5 + 3 * int((casella) / NUM_CASELLE_PER_RIGA)
 
@@ -1024,7 +1030,7 @@ async def poke_cell_specific(route,cell,encounters):
     with open(ENV_PATH+f"/{route}_evo_file.json", 'r') as ef:
         evo_dict = json.load(ef)
 
-    if casella < 42:
+    if casella < len(LvL):
         aumento = int(casella/(NUM_CASELLE_PER_RIGA*2)) + 2
         low_power = int((LvL[casella]-aumento)*coeff[int((casella)/NUM_CASELLE_PER_RIGA)])
         mid_power = int((LvL[casella])*coeff[int((casella)/NUM_CASELLE_PER_RIGA)])

@@ -105,7 +105,7 @@
             "metapod"
         ],
         [
-            25,
+            28,
             "butterfree"
         ]
     ],
@@ -116,7 +116,7 @@
             "caterpie"
         ],
         [
-            25,
+            28,
             "butterfree"
         ]
     ],
@@ -127,7 +127,7 @@
             "caterpie"
         ],
         [
-            25,
+            28,
             "metapod"
         ]
     ],
@@ -138,7 +138,7 @@
             "kakuna"
         ],
         [
-            25,
+            28,
             "beedrill"
         ]
     ],
@@ -149,7 +149,7 @@
             "weedle"
         ],
         [
-            25,
+            28,
             "beedrill"
         ]
     ],
@@ -160,7 +160,7 @@
             "weedle"
         ],
         [
-            25,
+            28,
             "kakuna"
         ]
     ],
@@ -200,56 +200,56 @@
     "rattata": [
         "base",
         [
-            28,
+            30,
             "raticate"
         ]
     ],
     "raticate": [
         "last",
         [
-            28,
+            30,
             "rattata"
         ]
     ],
     "rattata-alola": [
         "base",
         [
-            28,
+            30,
             "raticate-alola"
         ]
     ],
     "raticate-alola": [
         "last",
         [
-            28,
+            30,
             "rattata-alola"
         ]
     ],
     "spearow": [
         "base",
         [
-            30,
+            31,
             "fearow"
         ]
     ],
     "fearow": [
         "last",
         [
-            30,
+            31,
             "spearow"
         ]
     ],
     "ekans": [
         "base",
         [
-            31,
+            32,
             "arbok"
         ]
     ],
     "arbok": [
         "last",
         [
-            31,
+            32,
             "ekans"
         ]
     ],
@@ -265,10 +265,14 @@
         ]
     ],
     "pikachu": [
-        "base",
+        "mid",
+        [
+            11,
+            "pichu"
+        ],
         [
             40,
-            "raichu-alola"
+            "raichu"
         ]
     ],
     "raichu": [
@@ -285,6 +289,10 @@
     "raichu-alola": [
         "last",
         [
+            11,
+            "pichu"
+        ],
+        [
             40,
             "pikachu"
         ]
@@ -292,28 +300,28 @@
     "sandshrew": [
         "base",
         [
-            33,
+            34,
             "sandslash"
         ]
     ],
     "sandslash": [
         "last",
         [
-            33,
+            34,
             "sandshrew"
         ]
     ],
     "sandshrew-alola": [
         "base",
         [
-            33,
+            34,
             "sandslash-alola"
         ]
     ],
     "sandslash-alola": [
         "last",
         [
-            33,
+            34,
             "sandshrew-alola"
         ]
     ],
@@ -451,7 +459,7 @@
             "jigglypuff"
         ],
         [
-            35,
+            36,
             "wigglytuff"
         ]
     ],
@@ -462,7 +470,7 @@
             "igglybuff"
         ],
         [
-            35,
+            36,
             "wigglytuff"
         ]
     ],
@@ -473,7 +481,7 @@
             "igglybuff"
         ],
         [
-            35,
+            36,
             "jigglypuff"
         ]
     ],
@@ -557,14 +565,14 @@
     "paras": [
         "base",
         [
-            29,
+            32,
             "parasect"
         ]
     ],
     "parasect": [
         "last",
         [
-            29,
+            32,
             "paras"
         ]
     ],
@@ -585,70 +593,70 @@
     "diglett": [
         "base",
         [
-            29,
+            30,
             "dugtrio"
         ]
     ],
     "dugtrio": [
         "last",
         [
-            29,
+            30,
             "diglett"
         ]
     ],
     "diglett-alola": [
         "base",
         [
-            29,
+            30,
             "dugtrio-alola"
         ]
     ],
     "dugtrio-alola": [
         "last",
         [
-            29,
+            30,
             "diglett-alola"
         ]
     ],
     "meowth": [
         "base",
         [
-            32,
+            33,
             "persian"
         ]
     ],
     "persian": [
         "last",
         [
-            32,
+            33,
             "meowth"
         ]
     ],
     "meowth-alola": [
         "base",
         [
-            32,
+            33,
             "persian-alola"
         ]
     ],
     "persian-alola": [
         "last",
         [
-            32,
+            33,
             "meowth-alola"
         ]
     ],
     "meowth-galar": [
         "base",
         [
-            32,
+            33,
             "perrserker"
         ]
     ],
     "perrserker": [
         "last",
         [
-            32,
+            33,
             "meowth-galar"
         ]
     ],
@@ -1258,27 +1266,27 @@
         "last",
         [
             38,
-            "exeggutor-alola"
+            "exeggcute"
         ]
     ],
     "cubone": [
         "base",
         [
-            32,
+            33,
             "marowak-alola"
         ]
     ],
     "marowak": [
         "last",
         [
-            32,
+            33,
             "cubone"
         ]
     ],
     "marowak-alola": [
         "last",
         [
-            32,
+            33,
             "cubone"
         ]
     ],
@@ -1461,14 +1469,14 @@
     "goldeen": [
         "base",
         [
-            34,
+            35,
             "seaking"
         ]
     ],
     "seaking": [
         "last",
         [
-            34,
+            35,
             "goldeen"
         ]
     ],
@@ -1913,56 +1921,56 @@
     "sentret": [
         "base",
         [
-            26,
+            28,
             "furret"
         ]
     ],
     "furret": [
         "last",
         [
-            26,
+            28,
             "sentret"
         ]
     ],
     "hoothoot": [
         "base",
         [
-            31,
+            32,
             "noctowl"
         ]
     ],
     "noctowl": [
         "last",
         [
-            31,
+            32,
             "hoothoot"
         ]
     ],
     "ledyba": [
         "base",
         [
-            28,
+            31,
             "ledian"
         ]
     ],
     "ledian": [
         "last",
         [
-            28,
+            31,
             "ledyba"
         ]
     ],
     "spinarak": [
         "base",
         [
-            28,
+            31,
             "ariados"
         ]
     ],
     "ariados": [
         "last",
         [
-            28,
+            31,
             "spinarak"
         ]
     ],
@@ -2067,7 +2075,7 @@
             "marill"
         ],
         [
-            34,
+            36,
             "azumarill"
         ]
     ],
@@ -2078,7 +2086,7 @@
             "azurill"
         ],
         [
-            34,
+            36,
             "azumarill"
         ]
     ],
@@ -2089,21 +2097,21 @@
             "azurill"
         ],
         [
-            34,
+            36,
             "marill"
         ]
     ],
     "bonsly": [
         "base",
         [
-            30,
+            32,
             "sudowoodo"
         ]
     ],
     "sudowoodo": [
         "last",
         [
-            30,
+            32,
             "bonsly"
         ]
     ],
@@ -2157,14 +2165,14 @@
     "sunkern": [
         "base",
         [
-            30,
+            31,
             "sunflora"
         ]
     ],
     "sunflora": [
         "last",
         [
-            30,
+            31,
             "sunkern"
         ]
     ],
@@ -2185,28 +2193,28 @@
     "wooper": [
         "base",
         [
-            27,
+            28,
             "quagsire"
         ]
     ],
     "quagsire": [
         "last",
         [
-            27,
+            28,
             "wooper"
         ]
     ],
     "wooper-paldea": [
         "base",
         [
-            27,
+            28,
             "clodsire"
         ]
     ],
     "clodsire": [
         "last",
         [
-            27,
+            28,
             "wooper-paldea"
         ]
     ],
@@ -2241,14 +2249,14 @@
     "wynaut": [
         "base",
         [
-            28,
+            31,
             "wobbuffet"
         ]
     ],
     "wobbuffet": [
         "last",
         [
-            28,
+            31,
             "wynaut"
         ]
     ],
@@ -2311,14 +2319,14 @@
     "snubbull": [
         "base",
         [
-            33,
+            34,
             "granbull"
         ]
     ],
     "granbull": [
         "last",
         [
-            33,
+            34,
             "snubbull"
         ]
     ],
@@ -2376,10 +2384,14 @@
         ]
     ],
     "ursaring": [
-        "base",
+        "mid",
         [
-            27,
-            "wormadam-trash"
+            22,
+            "teddiursa"
+        ],
+        [
+            53,
+            "ursaluna"
         ]
     ],
     "ursaluna": [
@@ -2396,14 +2408,14 @@
     "slugma": [
         "base",
         [
-            29,
+            30,
             "magcargo"
         ]
     ],
     "magcargo": [
         "last",
         [
-            29,
+            30,
             "slugma"
         ]
     ],
@@ -2659,28 +2671,28 @@
     "poochyena": [
         "base",
         [
-            27,
+            29,
             "mightyena"
         ]
     ],
     "mightyena": [
         "last",
         [
-            27,
+            29,
             "poochyena"
         ]
     ],
     "zigzagoon": [
         "base",
         [
-            28,
+            30,
             "linoone"
         ]
     ],
     "linoone": [
         "last",
         [
-            28,
+            30,
             "zigzagoon"
         ]
     ],
@@ -2724,7 +2736,7 @@
             "cascoon"
         ],
         [
-            25,
+            28,
             "dustox"
         ]
     ],
@@ -2735,7 +2747,7 @@
             "wurmple"
         ],
         [
-            25,
+            28,
             "beautifly"
         ]
     ],
@@ -2746,7 +2758,7 @@
             "wurmple"
         ],
         [
-            25,
+            28,
             "silcoon"
         ]
     ],
@@ -2757,7 +2769,7 @@
             "wurmple"
         ],
         [
-            25,
+            28,
             "dustox"
         ]
     ],
@@ -2768,7 +2780,7 @@
             "wurmple"
         ],
         [
-            25,
+            28,
             "cascoon"
         ]
     ],
@@ -2855,14 +2867,14 @@
     "wingull": [
         "base",
         [
-            31,
+            32,
             "pelipper"
         ]
     ],
     "pelipper": [
         "last",
         [
-            31,
+            32,
             "wingull"
         ]
     ],
@@ -2913,14 +2925,14 @@
     "surskit": [
         "base",
         [
-            31,
+            32,
             "masquerain"
         ]
     ],
     "masquerain": [
         "last",
         [
-            31,
+            32,
             "surskit"
         ]
     ],
@@ -2939,18 +2951,22 @@
         ]
     ],
     "slakoth": [
+        "base",
+        [
+            26,
+            "vigoroth"
+        ],
+        [
+            55,
+            "slaking"
+        ]
+    ],
+    "vigoroth": [
         "mid",
         [
             26,
             "slakoth"
         ],
-        [
-            26,
-            "slakoth"
-        ]
-    ],
-    "vigoroth": [
-        "base",
         [
             55,
             "slaking"
@@ -2958,6 +2974,10 @@
     ],
     "slaking": [
         "last",
+        [
+            26,
+            "slakoth"
+        ],
         [
             55,
             "vigoroth"
@@ -3041,14 +3061,14 @@
     "skitty": [
         "base",
         [
-            28,
+            31,
             "delcatty"
         ]
     ],
     "delcatty": [
         "last",
         [
-            28,
+            31,
             "skitty"
         ]
     ],
@@ -3088,14 +3108,14 @@
     "meditite": [
         "base",
         [
-            30,
+            32,
             "medicham"
         ]
     ],
     "medicham": [
         "last",
         [
-            30,
+            32,
             "meditite"
         ]
     ],
@@ -3698,28 +3718,28 @@
     "bidoof": [
         "base",
         [
-            28,
+            30,
             "bibarel"
         ]
     ],
     "bibarel": [
         "last",
         [
-            28,
+            30,
             "bidoof"
         ]
     ],
     "kricketot": [
         "base",
         [
-            24,
+            27,
             "kricketune"
         ]
     ],
     "kricketune": [
         "last",
         [
-            24,
+            27,
             "kricketot"
         ]
     ],
@@ -3787,35 +3807,35 @@
     "burmy": [
         "base",
         [
-            27,
+            20,
             "mothim"
         ]
     ],
     "wormadam-plant": [
         "last",
         [
-            27,
+            29,
             "burmy"
         ]
     ],
     "wormadam-sandy": [
         "last",
         [
-            27,
+            29,
             "burmy"
         ]
     ],
     "wormadam-trash": [
         "last",
         [
-            27,
-            "ursaring"
+            29,
+            "burmy"
         ]
     ],
     "mothim": [
         "last",
         [
-            27,
+            20,
             "burmy"
         ]
     ],
@@ -3906,14 +3926,14 @@
     "glameow": [
         "base",
         [
-            33,
+            34,
             "purugly"
         ]
     ],
     "purugly": [
         "last",
         [
-            33,
+            34,
             "glameow"
         ]
     ],
@@ -4189,14 +4209,14 @@
     "patrat": [
         "base",
         [
-            29,
+            31,
             "watchog"
         ]
     ],
     "watchog": [
         "last",
         [
-            29,
+            31,
             "patrat"
         ]
     ],
@@ -4236,14 +4256,14 @@
     "purrloin": [
         "base",
         [
-            31,
+            32,
             "liepard"
         ]
     ],
     "liepard": [
         "last",
         [
-            31,
+            32,
             "purrloin"
         ]
     ],
@@ -4386,14 +4406,14 @@
     "woobat": [
         "base",
         [
-            32,
+            33,
             "swoobat"
         ]
     ],
     "swoobat": [
         "last",
         [
-            32,
+            33,
             "woobat"
         ]
     ],
@@ -5395,18 +5415,22 @@
         ]
     ],
     "froakie": [
+        "base",
+        [
+            26,
+            "frogadier"
+        ],
+        [
+            47,
+            "greninja"
+        ]
+    ],
+    "frogadier": [
         "mid",
         [
             26,
             "froakie"
         ],
-        [
-            26,
-            "froakie"
-        ]
-    ],
-    "frogadier": [
-        "base",
         [
             47,
             "greninja"
@@ -5415,6 +5439,10 @@
     "greninja": [
         "last",
         [
+            26,
+            "froakie"
+        ],
+        [
             47,
             "frogadier"
         ]
@@ -5422,14 +5450,14 @@
     "bunnelby": [
         "base",
         [
-            28,
+            30,
             "diggersby"
         ]
     ],
     "diggersby": [
         "last",
         [
-            28,
+            30,
             "bunnelby"
         ]
     ],
@@ -5473,7 +5501,7 @@
             "spewpa"
         ],
         [
-            26,
+            28,
             "vivillon"
         ]
     ],
@@ -5484,7 +5512,7 @@
             "scatterbug"
         ],
         [
-            26,
+            28,
             "vivillon"
         ]
     ],
@@ -5495,7 +5523,7 @@
             "scatterbug"
         ],
         [
-            26,
+            28,
             "spewpa"
         ]
     ],
@@ -5503,10 +5531,10 @@
         "base",
         [
             38,
-            "pyroar"
+            "pyroar-male"
         ]
     ],
-    "pyroar": [
+    "pyroar-male": [
         "last",
         [
             38,
@@ -5780,26 +5808,26 @@
             "sliggoo"
         ]
     ],
-    "goodra-hisui": [
-        "last",
-        [
-            23,
-            "goodra-hisui"
-        ],
-        [
-            57,
-            "sliggoo-hisui"
-        ]
-    ],
     "sliggoo-hisui": [
         "mid",
         [
             23,
-            "goodra-hisui"
+            "goomy"
         ],
         [
             57,
             "goodra-hisui"
+        ]
+    ],
+    "goodra-hisui": [
+        "last",
+        [
+            23,
+            "goomy"
+        ],
+        [
+            57,
+            "sliggoo-hisui"
         ]
     ],
     "phantump": [
@@ -5913,11 +5941,11 @@
         "mid",
         [
             27,
-            "rowlet-hisui"
+            "rowlet"
         ],
         [
             48,
-            "decidueye-hisui"
+            "decidueye"
         ]
     ],
     "decidueye": [
@@ -5931,22 +5959,11 @@
             "dartrix"
         ]
     ],
-    "rowlet-hisui": [
-        "base",
-        [
-            27,
-            "dartrix"
-        ],
-        [
-            48,
-            "decidueye-hisui"
-        ]
-    ],
     "decidueye-hisui": [
         "last",
         [
             27,
-            "rowlet-hisui"
+            "rowlet"
         ],
         [
             48,
@@ -6055,14 +6072,14 @@
     "yungoos": [
         "base",
         [
-            28,
+            30,
             "gumshoos"
         ]
     ],
     "gumshoos": [
         "last",
         [
-            28,
+            30,
             "yungoos"
         ]
     ],
@@ -6186,14 +6203,14 @@
     "dewpider": [
         "base",
         [
-            31,
+            32,
             "araquanid"
         ]
     ],
     "araquanid": [
         "last",
         [
-            31,
+            32,
             "dewpider"
         ]
     ],
@@ -6214,14 +6231,14 @@
     "morelull": [
         "base",
         [
-            29,
+            32,
             "shiinotic"
         ]
     ],
     "shiinotic": [
         "last",
         [
-            29,
+            32,
             "morelull"
         ]
     ],
@@ -6314,7 +6331,7 @@
             "sandygast"
         ]
     ],
-    "zekrom": [
+    "type-null": [
         "base",
         [
             49,
@@ -6325,7 +6342,7 @@
         "last",
         [
             49,
-            "zekrom"
+            "type-null"
         ]
     ],
     "jangmo-o": [
@@ -7208,28 +7225,28 @@
     "tarountula": [
         "base",
         [
-            25,
+            28,
             "spidops"
         ]
     ],
     "spidops": [
         "last",
         [
-            25,
+            28,
             "tarountula"
         ]
     ],
     "nymble": [
         "base",
         [
-            28,
+            29,
             "lokix"
         ]
     ],
     "lokix": [
         "last",
         [
-            28,
+            29,
             "nymble"
         ]
     ],
@@ -7543,14 +7560,14 @@
     "wiglett": [
         "base",
         [
-            28,
+            29,
             "wugtrio"
         ]
     ],
     "wugtrio": [
         "last",
         [
-            28,
+            29,
             "wiglett"
         ]
     ],

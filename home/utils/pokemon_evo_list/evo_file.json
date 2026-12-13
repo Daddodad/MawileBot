@@ -1266,7 +1266,7 @@
         "last",
         [
             38,
-            "exeggutor-alola"
+            "exeggcute"
         ]
     ],
     "cubone": [
@@ -2384,10 +2384,14 @@
         ]
     ],
     "ursaring": [
-        "base",
+        "mid",
         [
-            29,
-            "wormadam-trash"
+            22,
+            "teddiursa"
+        ],
+        [
+            53,
+            "ursaluna"
         ]
     ],
     "ursaluna": [
@@ -2947,18 +2951,22 @@
         ]
     ],
     "slakoth": [
+        "base",
+        [
+            26,
+            "vigoroth"
+        ],
+        [
+            55,
+            "slaking"
+        ]
+    ],
+    "vigoroth": [
         "mid",
         [
             26,
             "slakoth"
         ],
-        [
-            26,
-            "slakoth"
-        ]
-    ],
-    "vigoroth": [
-        "base",
         [
             55,
             "slaking"
@@ -2966,6 +2974,10 @@
     ],
     "slaking": [
         "last",
+        [
+            26,
+            "slakoth"
+        ],
         [
             55,
             "vigoroth"
@@ -3817,7 +3829,7 @@
         "last",
         [
             29,
-            "ursaring"
+            "burmy"
         ]
     ],
     "mothim": [
@@ -5519,10 +5531,10 @@
         "base",
         [
             38,
-            "pyroar"
+            "pyroar-male"
         ]
     ],
-    "pyroar": [
+    "pyroar-male": [
         "last",
         [
             38,
@@ -5796,26 +5808,26 @@
             "sliggoo"
         ]
     ],
-    "goodra-hisui": [
-        "last",
-        [
-            23,
-            "goodra-hisui"
-        ],
-        [
-            57,
-            "sliggoo-hisui"
-        ]
-    ],
     "sliggoo-hisui": [
         "mid",
         [
             23,
-            "goodra-hisui"
+            "goomy"
         ],
         [
             57,
             "goodra-hisui"
+        ]
+    ],
+    "goodra-hisui": [
+        "last",
+        [
+            23,
+            "goomy"
+        ],
+        [
+            57,
+            "sliggoo-hisui"
         ]
     ],
     "phantump": [
@@ -5929,11 +5941,11 @@
         "mid",
         [
             27,
-            "rowlet-hisui"
+            "rowlet"
         ],
         [
             48,
-            "decidueye-hisui"
+            "decidueye"
         ]
     ],
     "decidueye": [
@@ -5947,22 +5959,11 @@
             "dartrix"
         ]
     ],
-    "rowlet-hisui": [
-        "base",
-        [
-            27,
-            "dartrix"
-        ],
-        [
-            48,
-            "decidueye-hisui"
-        ]
-    ],
     "decidueye-hisui": [
         "last",
         [
             27,
-            "rowlet-hisui"
+            "rowlet"
         ],
         [
             48,
