@@ -424,7 +424,7 @@ async def get_poke_bst(pokemon):
                        "wobbuffett", "plusle", "minun", "spidops", "ariados", "delcatty",
                        "butterfree", "beedrill", "beautifly", "ledian", "dustox"]:
         return 450 + bst_bonus
-    if pokemon.lower() in ["sableye", "mawile", "farfetchd", "unown", "delibird", "luvdisc"]:
+    if pokemon.lower() in ["sableye", "mawile", "farfetchd", "unown", "delibird", "luvdisc", "spinda"]:
         return 445 + bst_bonus
 
     if pokemon.lower() == "cherrim":
